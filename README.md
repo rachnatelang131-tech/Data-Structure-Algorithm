@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-17-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-18-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--16-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **2** |
+| 🟢 Easy | **3** |
 | 🟡 Medium | **15** |
 | 🔴 Hard | **0** |
-| **Total** | **17** |
+| **Total** | **18** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **16** |
+| Java | **17** |
 | en-us | **1** |
 
 ## 📂 Repository Structure
@@ -52,10 +52,3 @@
 *Last updated: 2026-12-16* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0009-palindrome-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0009-palindrome-number) |
-<!---LeetCode Topics End-->
