@@ -52,3 +52,18 @@
 *Last updated: 2026-12-17* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0231-power-of-two) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0231-power-of-two) |
+<!---LeetCode Topics End-->
