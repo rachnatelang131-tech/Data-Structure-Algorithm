@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-19-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-20-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-2_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--17-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **4** |
+| 🟢 Easy | **5** |
 | 🟡 Medium | **15** |
 | 🔴 Hard | **0** |
-| **Total** | **19** |
+| **Total** | **20** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **18** |
+| Java | **19** |
 | en-us | **1** |
 
 ## 📂 Repository Structure
@@ -52,10 +52,3 @@
 *Last updated: 2026-12-17* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [0709-to-lower-case](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0709-to-lower-case) |
-<!---LeetCode Topics End-->
