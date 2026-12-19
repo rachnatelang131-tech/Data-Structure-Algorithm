@@ -52,3 +52,14 @@
 *Last updated: 2026-12-19* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1518-water-bottles) |
+## Simulation
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1518-water-bottles) |
+<!---LeetCode Topics End-->
