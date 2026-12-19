@@ -52,3 +52,22 @@
 *Last updated: 2026-12-17* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
+<!---LeetCode Topics End-->
