@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-23-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-24-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--19-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **8** |
+| 🟢 Easy | **9** |
 | 🟡 Medium | **15** |
 | 🔴 Hard | **0** |
-| **Total** | **23** |
+| **Total** | **24** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **22** |
+| Java | **23** |
 | en-us | **1** |
 
 ## 📂 Repository Structure
@@ -52,18 +52,3 @@
 *Last updated: 2026-12-19* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [1137-n-th-tribonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1137-n-th-tribonacci-number) |
-## Dynamic Programming
-|  |
-| ------- |
-| [1137-n-th-tribonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1137-n-th-tribonacci-number) |
-## Memoization
-|  |
-| ------- |
-| [1137-n-th-tribonacci-number](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1137-n-th-tribonacci-number) |
-<!---LeetCode Topics End-->
