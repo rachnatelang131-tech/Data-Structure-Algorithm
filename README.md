@@ -52,3 +52,14 @@
 *Last updated: 2026-12-20* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1480-running-sum-of-1d-array) |
+<!---LeetCode Topics End-->
