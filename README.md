@@ -52,3 +52,18 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Sorting
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+<!---LeetCode Topics End-->
