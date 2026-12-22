@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-30-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-31-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-4_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--22-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **15** |
+| 🟢 Easy | **16** |
 | 🟡 Medium | **15** |
 | 🔴 Hard | **0** |
-| **Total** | **30** |
+| **Total** | **31** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **29** |
+| Java | **30** |
 | en-us | **1** |
 
 ## 📂 Repository Structure
@@ -52,14 +52,3 @@
 *Last updated: 2026-12-22* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0771-jewels-and-stones](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0771-jewels-and-stones) |
-## String
-|  |
-| ------- |
-| [0771-jewels-and-stones](https://github.com/rachnatelang131-tech/Data-Structure-Algorithm/tree/master/0771-jewels-and-stones) |
-<!---LeetCode Topics End-->
