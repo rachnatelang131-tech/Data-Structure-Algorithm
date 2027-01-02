@@ -41,7 +41,11 @@
 ├── hackerrank/
 
 ```
+## My Learning Journey
 
+I am continuously practising Data Structures
+and Algorithms using Java to improve my
+problem-solving and programming skills.
 ---
 
 <div align="center">
