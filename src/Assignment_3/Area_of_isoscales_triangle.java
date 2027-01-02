@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Area_of_isoscales_triangle {
@@ -12,3 +10,4 @@ public class Area_of_isoscales_triangle {
         System.out.println("Area is .: " + area);
     }
 }
+

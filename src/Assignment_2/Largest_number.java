@@ -1,5 +1,3 @@
-package Assignment_2;
-
 import java.util.Scanner;
 
 public class Largest_number {
@@ -20,3 +18,4 @@ public class Largest_number {
         }
     }
 }
+

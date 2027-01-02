@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Addition {
@@ -12,3 +10,4 @@ public class Addition {
         System.out.println("addition of two numbers is.:  " + add);
     }
 }
+

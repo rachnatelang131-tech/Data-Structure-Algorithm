@@ -1,5 +1,3 @@
-package Assignment_2;
-
 import java.util.Scanner;
 
 public class Operations {
@@ -46,3 +44,4 @@ public class Operations {
 
     }
 }
+

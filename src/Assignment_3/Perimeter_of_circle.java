@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
     public class Perimeter_of_circle {
@@ -12,5 +10,6 @@ import java.util.Scanner;
 
         }
     }
+
 
 

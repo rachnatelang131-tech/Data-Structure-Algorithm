@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Volume_of_cone {
@@ -12,3 +10,4 @@ public class Volume_of_cone {
         System.out.println("volume of cone is.: " + volume);
     }
 }
+

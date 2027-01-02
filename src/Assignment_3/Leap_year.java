@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Leap_year {
@@ -16,3 +14,4 @@ public class Leap_year {
         }
     }
 }
+

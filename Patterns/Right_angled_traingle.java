@@ -1,5 +1,3 @@
-package Patterns;
-
 public class Right_angled_traingle {
     public static void main(String[] args) {
 
@@ -17,3 +15,4 @@ public class Right_angled_traingle {
         }
     }
 }
+

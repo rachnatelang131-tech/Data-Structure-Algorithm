@@ -1,3 +1,5 @@
+package leetcode.easy.p1464_maximum_product_of_two_elements_in_an_array;
+
 class Solution {
     public int maxProduct(int[] nums) {
         int smax = -1;
@@ -16,3 +18,5 @@ class Solution {
         return ans;
     }
 }
+
+

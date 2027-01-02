@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Average_marks {
@@ -26,5 +24,6 @@ public class Average_marks {
         System.out.println("Average is: " + avg);
     }
 }
+
 
 

@@ -1,5 +1,3 @@
-package Patterns;
-
 public class Inverted_Right_Angled_Triangle {
     public static void main(String[] args) {
 
@@ -15,3 +13,4 @@ public class Inverted_Right_Angled_Triangle {
         }
     }
 }
+

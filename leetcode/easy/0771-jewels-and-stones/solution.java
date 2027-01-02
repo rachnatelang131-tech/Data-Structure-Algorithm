@@ -1,3 +1,4 @@
+package leetcode.easy.p0771_jewels_and_stones;
 
 class Solution {
     public int numJewelsInStones(String jewels, String stones) {
@@ -18,3 +19,6 @@ class Solution {
         return count;
     }
 }
+
+
+

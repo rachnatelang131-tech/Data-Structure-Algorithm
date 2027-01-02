@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class perimeter_of_parallelogram {
@@ -12,3 +10,4 @@ public class perimeter_of_parallelogram {
         System.out.println("Perimeter of parallelogram.: " + perimeter);
     }
 }
+

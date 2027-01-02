@@ -1,5 +1,3 @@
-package Patterns;
-
 public class Solid_rectangle {
     public static void main(String[] args) {
 
@@ -16,3 +14,4 @@ public class Solid_rectangle {
         }
     }
 }
+

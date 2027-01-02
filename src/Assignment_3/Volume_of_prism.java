@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Volume_of_prism {
@@ -12,3 +10,4 @@ public class Volume_of_prism {
         System.out.println("Volume of prism is.: " + volume);
     }
 }
+

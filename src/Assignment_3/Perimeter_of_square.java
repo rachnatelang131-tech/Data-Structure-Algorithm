@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Perimeter_of_square {
@@ -11,3 +9,4 @@ public class Perimeter_of_square {
         System.out.println("perimeter of square is.: " + perimeter);
     }
 }
+

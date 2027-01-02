@@ -1,3 +1,5 @@
+package leetcode.easy.p1480_running_sum_of_1d_array;
+
 class Solution {
     public int[] runningSum(int[] nums) {
          for (int i = 1; i < nums.length; i++) {
@@ -8,3 +10,5 @@ class Solution {
         
     }
 }
+
+

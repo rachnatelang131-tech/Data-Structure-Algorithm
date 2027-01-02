@@ -24,3 +24,4 @@ class Solution {
         return second_term;
     }
 }
+

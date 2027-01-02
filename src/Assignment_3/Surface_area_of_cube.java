@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Surface_area_of_cube {
@@ -13,3 +11,4 @@ public class Surface_area_of_cube {
 
     }
 }
+

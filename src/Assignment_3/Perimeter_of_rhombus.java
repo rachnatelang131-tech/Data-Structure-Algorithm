@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Perimeter_of_rhombus {
@@ -12,3 +10,4 @@ public class Perimeter_of_rhombus {
 
     }
 }
+

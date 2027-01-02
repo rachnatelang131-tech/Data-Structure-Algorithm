@@ -1,3 +1,5 @@
+package leetcode.easy.p1929_concatenation_of_array;
+
 class Solution {
     public int[] getConcatenation(int[] nums) {
 
@@ -13,3 +15,5 @@ class Solution {
         return ans;
     }
 }
+
+

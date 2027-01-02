@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Area_of_eq {
@@ -13,4 +11,5 @@ public class Area_of_eq {
         System.out.println("Area of Equilateral Triangle: " + area);
     }
 }
+
 

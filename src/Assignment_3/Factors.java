@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Factors {
@@ -18,3 +16,4 @@ public class Factors {
         }
     }
 }
+

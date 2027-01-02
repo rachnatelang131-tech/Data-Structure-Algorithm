@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Fibbonacci_series {
@@ -23,3 +21,4 @@ public class Fibbonacci_series {
         }
     }
 }
+

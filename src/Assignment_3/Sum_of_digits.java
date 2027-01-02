@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Sum_of_digits {
@@ -21,3 +19,4 @@ public class Sum_of_digits {
 
     }
 }
+

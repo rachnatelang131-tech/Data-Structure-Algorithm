@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Curved_surface_area {
@@ -12,3 +10,4 @@ public class Curved_surface_area {
         System.out.println("Curved surface area of cylinder.: " + area);
     }
 }
+

@@ -1,5 +1,3 @@
-package Assignment_2;
-
 import java.util.Scanner;
 
 public class Greeting_msg {
@@ -12,3 +10,4 @@ public class Greeting_msg {
 
     }
 }
+

@@ -1,5 +1,3 @@
-package Patterns;
-
 public class Solid_rhombus {
     public static void main(String[] args) {
         int n = 4;
@@ -18,3 +16,4 @@ public class Solid_rhombus {
         }
     }
 }
+

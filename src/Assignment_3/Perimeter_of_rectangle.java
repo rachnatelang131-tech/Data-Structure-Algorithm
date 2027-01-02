@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Perimeter_of_rectangle {
@@ -12,3 +10,4 @@ public class Perimeter_of_rectangle {
         System.out.println("Perimeter of rectangle is.: " + perimeter);
     }
 }
+

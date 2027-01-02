@@ -1,5 +1,3 @@
-package Assignment_2;
-
 import java.util.Scanner;
 
 public class rupees_dollar {
@@ -12,3 +10,4 @@ public class rupees_dollar {
         System.out.println(rup + "rupees is equal to " + dol + "$.");
     }
 }
+

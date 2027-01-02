@@ -1,5 +1,3 @@
-package Assignment_3;
-
 import java.util.Scanner;
 
 public class Discount_on_product {
@@ -19,3 +17,4 @@ public class Discount_on_product {
 
     }
 }
+

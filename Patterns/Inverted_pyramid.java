@@ -1,5 +1,3 @@
-package Patterns;
-
 public class Inverted_pyramid {
 
     public static void main(String[] args) {
